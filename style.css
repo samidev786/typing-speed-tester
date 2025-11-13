@@ -1,0 +1,77 @@
+/* style.css */
+
+/* --- Reset & Base Styling --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+/* --- Sentence Display --- */
+#sentence,#result {
+    background-color: #ffffffd9;
+    padding: 20px 30px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+/* --- Input Box --- */
+#input {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px 18px;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    border: 2px solid #a0c4ff;
+    outline: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+#input:focus {
+    border-color: #0077ff;
+    box-shadow: 0 4px 15px rgba(0, 119, 255, 0.3);
+}
+
+/* --- Reset Button --- */
+#resetBtn {
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 10px;
+    background-color: #0077ff;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#resetBtn:hover {
+    background-color: #005fcc;
+    transform: translateY(-2px);
+}
+
+#resetBtn:active {
+    transform: translateY(1px);
+}
+
+.none{
+    display: none;
+}
